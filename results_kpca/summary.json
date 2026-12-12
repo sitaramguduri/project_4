@@ -1,0 +1,69 @@
+{
+    "method": "Kernel PCA",
+    "dataset": "BloodMNIST",
+    "kernel": "rbf",
+    "gamma": 0.00042517006802721087,
+    "alpha": 0.001,
+    "training_samples": 11959,
+    "test_samples": 3421,
+    "original_dimensions": 2352,
+    "max_components": 500,
+    "computation_time_seconds": 302.66101133381017,
+    "inverse_training_samples": 3000,
+    "variance_thresholds": {
+        "90": 113,
+        "95": 229,
+        "99": null
+    },
+    "reconstruction_results": [
+        {
+            "components": 5,
+            "mse": 0.011022643997393148,
+            "dimensionality_reduction_percent": 99.7874149659864,
+            "explained_kernel_variance_percent": 46.27798822102687,
+            "decoder_time_seconds": 4.880521500017494
+        },
+        {
+            "components": 10,
+            "mse": 0.009040126336960675,
+            "dimensionality_reduction_percent": 99.57482993197279,
+            "explained_kernel_variance_percent": 56.91402036397088,
+            "decoder_time_seconds": 4.540086708031595
+        },
+        {
+            "components": 20,
+            "mse": 0.007043411194809043,
+            "dimensionality_reduction_percent": 99.14965986394559,
+            "explained_kernel_variance_percent": 68.94974526518848,
+            "decoder_time_seconds": 4.687279583886266
+        },
+        {
+            "components": 50,
+            "mse": 0.005624105409192235,
+            "dimensionality_reduction_percent": 97.87414965986395,
+            "explained_kernel_variance_percent": 81.67575302068731,
+            "decoder_time_seconds": 4.837305124849081
+        },
+        {
+            "components": 100,
+            "mse": 0.005257691941961116,
+            "dimensionality_reduction_percent": 95.74829931972789,
+            "explained_kernel_variance_percent": 88.92183085547234,
+            "decoder_time_seconds": 4.361801875056699
+        },
+        {
+            "components": 200,
+            "mse": 0.005139128346172617,
+            "dimensionality_reduction_percent": 91.49659863945578,
+            "explained_kernel_variance_percent": 94.25795961916037,
+            "decoder_time_seconds": 5.068769208155572
+        },
+        {
+            "components": 500,
+            "mse": 0.005116293581315544,
+            "dimensionality_reduction_percent": 78.74149659863946,
+            "explained_kernel_variance_percent": 98.22249246801658,
+            "decoder_time_seconds": 5.554656750056893
+        }
+    ]
+}

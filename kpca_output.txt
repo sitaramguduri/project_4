@@ -1,0 +1,41 @@
+Training images: (11959, 28, 28, 3)
+Testing images: (3421, 28, 28, 3)
+Data matrix shape: (11959, 2352)
+Number of features: 2352
+Number of samples: 11959
+Kernel matrix shape: (11959, 11959)
+Kernel: RBF
+Gamma: 0.00042517006802721087
+Alpha: 0.001
+Kernel PCA computation time: 302.66101133381017
+Eigenvalues shape: (500,)
+Eigenvectors shape: (11959, 500)
+Projected training shape: (11959, 500)
+Projected test shape: (3421, 500)
+90% kernel variance: 113 components
+95% kernel variance: 229 components
+99% kernel variance: more than 500 components
+
+Reconstructing with 5 components...
+Components:    5 | MSE: 0.011023 | Dimensionality reduction: 99.79% | Kernel variance retained: 46.28%
+
+Reconstructing with 10 components...
+Components:   10 | MSE: 0.009040 | Dimensionality reduction: 99.57% | Kernel variance retained: 56.91%
+
+Reconstructing with 20 components...
+Components:   20 | MSE: 0.007043 | Dimensionality reduction: 99.15% | Kernel variance retained: 68.95%
+
+Reconstructing with 50 components...
+Components:   50 | MSE: 0.005624 | Dimensionality reduction: 97.87% | Kernel variance retained: 81.68%
+
+Reconstructing with 100 components...
+Components:  100 | MSE: 0.005258 | Dimensionality reduction: 95.75% | Kernel variance retained: 88.92%
+
+Reconstructing with 200 components...
+Components:  200 | MSE: 0.005139 | Dimensionality reduction: 91.50% | Kernel variance retained: 94.26%
+
+Reconstructing with 500 components...
+Components:  500 | MSE: 0.005116 | Dimensionality reduction: 78.74% | Kernel variance retained: 98.22%
+
+Kernel PCA experiment completed.
+All results saved in results_kpca/

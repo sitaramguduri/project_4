@@ -1,0 +1,130 @@
+Training images: (11959, 28, 28, 3)
+Validation images: (1712, 28, 28, 3)
+Testing images: (3421, 28, 28, 3)
+Data matrix shape: (11959, 2352)
+Number of features: 2352
+Number of samples: 11959
+
+============================================================
+Running ICA with 5 components
+============================================================
+ICA computation time: 16.356832250021398
+Number of iterations: 1000
+Converged: False
+WARNING: ICA did not converge. Results should be interpreted with caution.
+Projected training shape: (11959, 5)
+Projected test shape: (3421, 5)
+Mixing matrix shape: (2352, 5)
+Unmixing matrix shape: (5, 2352)
+Components:    5 | MSE: 0.010884 | Dimensionality reduction: 99.79%
+Test variance reconstructed: 47.17%
+Mean absolute kurtosis: 1.325333
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 10 components
+============================================================
+ICA computation time: 19.669087040936574
+Number of iterations: 1000
+Converged: False
+WARNING: ICA did not converge. Results should be interpreted with caution.
+Projected training shape: (11959, 10)
+Projected test shape: (3421, 10)
+Mixing matrix shape: (2352, 10)
+Unmixing matrix shape: (10, 2352)
+Components:   10 | MSE: 0.008683 | Dimensionality reduction: 99.57%
+Test variance reconstructed: 57.85%
+Mean absolute kurtosis: 1.628250
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 20 components
+============================================================
+ICA computation time: 26.30235387501307
+Number of iterations: 1000
+Converged: False
+WARNING: ICA did not converge. Results should be interpreted with caution.
+Projected training shape: (11959, 20)
+Projected test shape: (3421, 20)
+Mixing matrix shape: (2352, 20)
+Unmixing matrix shape: (20, 2352)
+Components:   20 | MSE: 0.006188 | Dimensionality reduction: 99.15%
+Test variance reconstructed: 69.97%
+Mean absolute kurtosis: 1.573008
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 50 components
+============================================================
+ICA computation time: 10.552388542098925
+Number of iterations: 94
+Converged: True
+Projected training shape: (11959, 50)
+Projected test shape: (3421, 50)
+Mixing matrix shape: (2352, 50)
+Unmixing matrix shape: (50, 2352)
+Components:   50 | MSE: 0.003537 | Dimensionality reduction: 97.87%
+Test variance reconstructed: 82.83%
+Mean absolute kurtosis: 2.649945
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 100 components
+============================================================
+ICA computation time: 185.89850304205902
+Number of iterations: 344
+Converged: True
+Projected training shape: (11959, 100)
+Projected test shape: (3421, 100)
+Mixing matrix shape: (2352, 100)
+Unmixing matrix shape: (100, 2352)
+Components:  100 | MSE: 0.002025 | Dimensionality reduction: 95.75%
+Test variance reconstructed: 90.17%
+Mean absolute kurtosis: 2.677308
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 200 components
+============================================================
+ICA computation time: 153.29663041699678
+Number of iterations: 205
+Converged: True
+Projected training shape: (11959, 200)
+Projected test shape: (3421, 200)
+Mixing matrix shape: (2352, 200)
+Unmixing matrix shape: (200, 2352)
+Components:  200 | MSE: 0.000926 | Dimensionality reduction: 91.50%
+Test variance reconstructed: 95.51%
+Mean absolute kurtosis: 3.514631
+Mean absolute correlation: 0.000000
+
+============================================================
+Running ICA with 500 components
+============================================================
+ICA computation time: 744.3600277919322
+Number of iterations: 764
+Converged: True
+Projected training shape: (11959, 500)
+Projected test shape: (3421, 500)
+Mixing matrix shape: (2352, 500)
+Unmixing matrix shape: (500, 2352)
+Components:  500 | MSE: 0.000122 | Dimensionality reduction: 78.74%
+Test variance reconstructed: 99.41%
+Mean absolute kurtosis: 7.551561
+Mean absolute correlation: 0.000000
+
+============================================================
+ICA EXPERIMENT SUMMARY
+============================================================
+Components:    5 | MSE: 0.010884 | Time: 16.36s | Iterations: 1000 | Converged: False
+Components:   10 | MSE: 0.008683 | Time: 19.67s | Iterations: 1000 | Converged: False
+Components:   20 | MSE: 0.006188 | Time: 26.30s | Iterations: 1000 | Converged: False
+Components:   50 | MSE: 0.003537 | Time: 10.55s | Iterations: 94 | Converged: True
+Components:  100 | MSE: 0.002025 | Time: 185.90s | Iterations: 344 | Converged: True
+Components:  200 | MSE: 0.000926 | Time: 153.30s | Iterations: 205 | Converged: True
+Components:  500 | MSE: 0.000122 | Time: 744.36s | Iterations: 764 | Converged: True
+
+Total ICA fitting time: 1156.44 seconds
+
+ICA experiment completed.
+All results saved in results_ica/

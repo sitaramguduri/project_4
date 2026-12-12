@@ -1,0 +1,57 @@
+============================================================
+Experiment 1: reconstruction
+============================================================
+d=  5 | PCA-EVD MSE 0.010884 | PCA-SVD MSE 0.010884 | Kernel PCA MSE 0.011023 | ICA MSE 0.010884
+d= 10 | PCA-EVD MSE 0.008683 | PCA-SVD MSE 0.008683 | Kernel PCA MSE 0.009040 | ICA MSE 0.008683
+d= 20 | PCA-EVD MSE 0.006188 | PCA-SVD MSE 0.006188 | Kernel PCA MSE 0.007043 | ICA MSE 0.006188
+d= 50 | PCA-EVD MSE 0.003537 | PCA-SVD MSE 0.003537 | Kernel PCA MSE 0.005624 | ICA MSE 0.003537
+d=100 | PCA-EVD MSE 0.002025 | PCA-SVD MSE 0.002025 | Kernel PCA MSE 0.005258 | ICA MSE 0.002025
+d=200 | PCA-EVD MSE 0.000926 | PCA-SVD MSE 0.000926 | Kernel PCA MSE 0.005139 | ICA MSE 0.000926
+d=500 | PCA-EVD MSE 0.000122 | PCA-SVD MSE 0.000122 | Kernel PCA MSE 0.005116 | ICA MSE 0.000122
+
+============================================================
+Experiment 2: classification
+============================================================
+Raw pixels  | Indicator regression  | test acc 0.7366
+Raw pixels  | LDA                   | test acc 0.7828
+Raw pixels  | QDA                   | test acc 0.3163
+Raw pixels  | K-means               | test acc 0.5560
+Raw pixels  | KNN                   | test acc 0.7463
+PCA-EVD    d=  5 | Indicator 0.494 | Polynomial 0.634 | LDA 0.631 | QDA 0.680 | K-means 0.532 | KNN 0.671
+PCA-EVD    d= 10 | Indicator 0.513 | Polynomial 0.669 | LDA 0.634 | QDA 0.694 | K-means 0.525 | KNN 0.687
+PCA-EVD    d= 20 | Indicator 0.591 | Polynomial 0.742 | LDA 0.669 | QDA 0.760 | K-means 0.555 | KNN 0.730
+PCA-EVD    d= 50 | Indicator 0.616 | Polynomial 0.817 | LDA 0.694 | QDA 0.783 | K-means 0.556 | KNN 0.749
+PCA-EVD    d=100 | Indicator 0.663 | Polynomial 0.771 | LDA 0.755 | QDA 0.815 | K-means 0.558 | KNN 0.749
+PCA-EVD    d=200 | Indicator 0.729 | LDA 0.793 | QDA 0.841 | K-means 0.558 | KNN 0.749
+PCA-EVD    d=500 | Indicator 0.744 | LDA 0.804 | QDA 0.679 | K-means 0.557 | KNN 0.747
+PCA-SVD    d=  5 | Indicator 0.494 | Polynomial 0.634 | LDA 0.631 | QDA 0.680 | K-means 0.532 | KNN 0.671
+PCA-SVD    d= 10 | Indicator 0.513 | Polynomial 0.669 | LDA 0.634 | QDA 0.694 | K-means 0.525 | KNN 0.687
+PCA-SVD    d= 20 | Indicator 0.591 | Polynomial 0.742 | LDA 0.669 | QDA 0.760 | K-means 0.555 | KNN 0.730
+PCA-SVD    d= 50 | Indicator 0.616 | Polynomial 0.817 | LDA 0.694 | QDA 0.783 | K-means 0.556 | KNN 0.749
+PCA-SVD    d=100 | Indicator 0.663 | Polynomial 0.771 | LDA 0.755 | QDA 0.815 | K-means 0.558 | KNN 0.749
+PCA-SVD    d=200 | Indicator 0.729 | LDA 0.793 | QDA 0.841 | K-means 0.558 | KNN 0.749
+PCA-SVD    d=500 | Indicator 0.744 | LDA 0.804 | QDA 0.679 | K-means 0.557 | KNN 0.747
+Kernel PCA d=  5 | Indicator 0.494 | Polynomial 0.636 | LDA 0.629 | QDA 0.681 | K-means 0.532 | KNN 0.675
+Kernel PCA d= 10 | Indicator 0.512 | Polynomial 0.670 | LDA 0.631 | QDA 0.692 | K-means 0.551 | KNN 0.687
+Kernel PCA d= 20 | Indicator 0.592 | Polynomial 0.744 | LDA 0.671 | QDA 0.759 | K-means 0.552 | KNN 0.732
+Kernel PCA d= 50 | Indicator 0.623 | Polynomial 0.819 | LDA 0.693 | QDA 0.785 | K-means 0.556 | KNN 0.750
+Kernel PCA d=100 | Indicator 0.681 | Polynomial 0.790 | LDA 0.759 | QDA 0.822 | K-means 0.556 | KNN 0.749
+Kernel PCA d=200 | Indicator 0.777 | LDA 0.805 | QDA 0.844 | K-means 0.557 | KNN 0.752
+Kernel PCA d=500 | Indicator 0.822 | LDA 0.839 | QDA 0.722 | K-means 0.557 | KNN 0.747
+ICA        d=  5 | Indicator 0.494 | Polynomial 0.634 | LDA 0.631 | QDA 0.680 | K-means 0.472 | KNN 0.650
+ICA        d= 10 | Indicator 0.513 | Polynomial 0.669 | LDA 0.634 | QDA 0.694 | K-means 0.435 | KNN 0.616
+ICA        d= 20 | Indicator 0.591 | Polynomial 0.742 | LDA 0.669 | QDA 0.760 | K-means 0.456 | KNN 0.669
+ICA        d= 50 | Indicator 0.616 | Polynomial 0.817 | LDA 0.694 | QDA 0.783 | K-means 0.440 | KNN 0.618
+ICA        d=100 | Indicator 0.663 | Polynomial 0.771 | LDA 0.755 | QDA 0.815 | K-means 0.418 | KNN 0.493
+ICA        d=200 | Indicator 0.729 | LDA 0.793 | QDA 0.841 | K-means 0.449 | KNN 0.271
+ICA        d=500 | Indicator 0.744 | LDA 0.804 | QDA 0.679 | K-means 0.420 | KNN 0.144
+
+============================================================
+Experiment 3: computational efficiency
+============================================================
+PCA-EVD    | fit      8.8s at d=500 | peak memory +430 MB
+PCA-SVD    | fit     49.0s at d=500 | peak memory +1099 MB
+Kernel PCA | fit    284.0s at d=500 | peak memory +2806 MB
+ICA        | fit    953.6s at d=500 | peak memory +605 MB
+
+Done. Results saved in results_comparison/

@@ -1,0 +1,57 @@
+{
+    "method": "PCA-Eigen",
+    "dataset": "BloodMNIST",
+    "training_samples": 11959,
+    "test_samples": 3421,
+    "original_dimensions": 2352,
+    "computation_time_seconds": 14.235144834034145,
+    "variance_thresholds": {
+        "90": 96,
+        "95": 176,
+        "99": 413
+    },
+    "reconstruction_results": [
+        {
+            "components": 5,
+            "mse": 0.010884020381052592,
+            "dimensionality_reduction_percent": 99.7874149659864,
+            "explained_variance_percent": 47.23805786785862
+        },
+        {
+            "components": 10,
+            "mse": 0.008683131045111082,
+            "dimensionality_reduction_percent": 99.57482993197279,
+            "explained_variance_percent": 58.07218925152063
+        },
+        {
+            "components": 20,
+            "mse": 0.006187548827631104,
+            "dimensionality_reduction_percent": 99.14965986394559,
+            "explained_variance_percent": 70.28884163506565
+        },
+        {
+            "components": 50,
+            "mse": 0.0035368478129479248,
+            "dimensionality_reduction_percent": 97.87414965986395,
+            "explained_variance_percent": 83.1791003544596
+        },
+        {
+            "components": 100,
+            "mse": 0.002024883101582996,
+            "dimensionality_reduction_percent": 95.74829931972789,
+            "explained_variance_percent": 90.48813903966122
+        },
+        {
+            "components": 200,
+            "mse": 0.0009258227011297097,
+            "dimensionality_reduction_percent": 91.49659863945578,
+            "explained_variance_percent": 95.7742712558354
+        },
+        {
+            "components": 500,
+            "mse": 0.00012194153451483092,
+            "dimensionality_reduction_percent": 78.74149659863946,
+            "explained_variance_percent": 99.50209092175572
+        }
+    ]
+}
