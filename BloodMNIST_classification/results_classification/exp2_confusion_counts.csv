@@ -1,0 +1,41 @@
+method,input,true_class,Basophil,Eosinophil,Erythroblast,Immature granulocyte,Lymphocyte,Monocyte,Neutrophil,Platelet
+Indicator regression,raw,Basophil,88,24,3,87,10,7,25,0
+Indicator regression,raw,Eosinophil,9,565,0,11,4,2,32,1
+Indicator regression,raw,Erythroblast,5,2,231,22,20,3,24,4
+Indicator regression,raw,Immature granulocyte,36,23,14,382,24,54,44,2
+Indicator regression,raw,Lymphocyte,6,0,18,24,170,2,19,4
+Indicator regression,raw,Monocyte,7,4,0,118,5,129,21,0
+Indicator regression,raw,Neutrophil,12,47,21,65,10,9,495,7
+Indicator regression,raw,Platelet,0,0,1,0,1,0,8,460
+Indicator regression,pc500,Basophil,61,37,5,106,6,2,27,0
+Indicator regression,pc500,Eosinophil,2,591,0,4,3,1,22,1
+Indicator regression,pc500,Erythroblast,2,3,229,29,21,2,21,4
+Indicator regression,pc500,Immature granulocyte,11,20,15,429,17,47,39,1
+Indicator regression,pc500,Lymphocyte,4,0,18,29,181,1,8,2
+Indicator regression,pc500,Monocyte,1,4,0,148,2,123,6,0
+Indicator regression,pc500,Neutrophil,3,69,29,62,8,8,472,15
+Indicator regression,pc500,Platelet,0,0,0,0,1,0,9,460
+LDA,raw,Basophil,141,7,0,72,7,9,8,0
+LDA,raw,Eosinophil,11,557,1,15,1,2,37,0
+LDA,raw,Erythroblast,10,0,237,23,23,3,13,2
+LDA,raw,Immature granulocyte,54,5,4,374,20,74,48,0
+LDA,raw,Lymphocyte,4,0,18,27,181,2,11,0
+LDA,raw,Monocyte,9,0,0,95,4,169,7,0
+LDA,raw,Neutrophil,13,14,11,55,8,6,559,0
+LDA,raw,Platelet,0,0,3,0,2,0,5,460
+LDA,pc100,Basophil,125,18,0,84,8,9,0,0
+LDA,pc100,Eosinophil,15,565,0,10,3,4,27,0
+LDA,pc100,Erythroblast,6,0,206,28,23,5,18,25
+LDA,pc100,Immature granulocyte,65,21,4,351,14,84,40,0
+LDA,pc100,Lymphocyte,23,0,24,15,172,3,6,0
+LDA,pc100,Monocyte,8,5,0,135,1,131,4,0
+LDA,pc100,Neutrophil,4,11,20,40,6,5,580,0
+LDA,pc100,Platelet,0,0,15,0,0,0,1,454
+LDA,pc500,Basophil,148,7,0,77,5,4,3,0
+LDA,pc500,Eosinophil,14,564,0,2,3,3,38,0
+LDA,pc500,Erythroblast,10,0,238,24,24,2,11,2
+LDA,pc500,Immature granulocyte,53,7,3,390,13,80,33,0
+LDA,pc500,Lymphocyte,10,0,15,27,185,2,4,0
+LDA,pc500,Monocyte,4,0,0,100,1,179,0,0
+LDA,pc500,Neutrophil,9,9,13,45,4,3,583,0
+LDA,pc500,Platelet,0,0,2,0,1,0,3,464

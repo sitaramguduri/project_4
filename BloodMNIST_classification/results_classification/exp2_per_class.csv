@@ -1,0 +1,41 @@
+method,input,true_class,test_n,correct,recall_pct
+Indicator regression,raw,Basophil,244,88,36.0655737704918
+Indicator regression,raw,Eosinophil,624,565,90.5448717948718
+Indicator regression,raw,Erythroblast,311,231,74.27652733118971
+Indicator regression,raw,Immature granulocyte,579,382,65.97582037996546
+Indicator regression,raw,Lymphocyte,243,170,69.95884773662551
+Indicator regression,raw,Monocyte,284,129,45.42253521126761
+Indicator regression,raw,Neutrophil,666,495,74.32432432432432
+Indicator regression,raw,Platelet,470,460,97.87234042553192
+Indicator regression,pc500,Basophil,244,61,25.0
+Indicator regression,pc500,Eosinophil,624,591,94.71153846153847
+Indicator regression,pc500,Erythroblast,311,229,73.63344051446946
+Indicator regression,pc500,Immature granulocyte,579,429,74.09326424870466
+Indicator regression,pc500,Lymphocyte,243,181,74.48559670781893
+Indicator regression,pc500,Monocyte,284,123,43.309859154929576
+Indicator regression,pc500,Neutrophil,666,472,70.87087087087087
+Indicator regression,pc500,Platelet,470,460,97.87234042553192
+LDA,raw,Basophil,244,141,57.78688524590164
+LDA,raw,Eosinophil,624,557,89.26282051282051
+LDA,raw,Erythroblast,311,237,76.20578778135048
+LDA,raw,Immature granulocyte,579,374,64.59412780656304
+LDA,raw,Lymphocyte,243,181,74.48559670781893
+LDA,raw,Monocyte,284,169,59.50704225352113
+LDA,raw,Neutrophil,666,559,83.93393393393393
+LDA,raw,Platelet,470,460,97.87234042553192
+LDA,pc100,Basophil,244,125,51.22950819672131
+LDA,pc100,Eosinophil,624,565,90.5448717948718
+LDA,pc100,Erythroblast,311,206,66.2379421221865
+LDA,pc100,Immature granulocyte,579,351,60.62176165803109
+LDA,pc100,Lymphocyte,243,172,70.78189300411523
+LDA,pc100,Monocyte,284,131,46.12676056338028
+LDA,pc100,Neutrophil,666,580,87.08708708708708
+LDA,pc100,Platelet,470,454,96.59574468085107
+LDA,pc500,Basophil,244,148,60.65573770491803
+LDA,pc500,Eosinophil,624,564,90.38461538461539
+LDA,pc500,Erythroblast,311,238,76.52733118971061
+LDA,pc500,Immature granulocyte,579,390,67.35751295336787
+LDA,pc500,Lymphocyte,243,185,76.13168724279835
+LDA,pc500,Monocyte,284,179,63.028169014084504
+LDA,pc500,Neutrophil,666,583,87.53753753753753
+LDA,pc500,Platelet,470,464,98.72340425531915
