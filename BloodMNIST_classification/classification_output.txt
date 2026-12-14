@@ -1,0 +1,15 @@
+Training 11,959 · validation 1,712 · test 3,421 images · 2,352 original features (28 × 28 × 3).
+
+Selected PCA dimensions:
+method
+LDA                     500
+Indicator regression    500
+
+              method input  test_n  correct  accuracy_pct  macro_f1_pct
+Indicator regression   raw    3421     2520         73.66         70.14
+Indicator regression pc500    3421     2546         74.42         70.10
+                 LDA   raw    3421     2678         78.28         76.07
+                 LDA pc100    3421     2584         75.53         71.83
+                 LDA pc500    3421     2751         80.42         78.18
+
+Results: results_classification/

@@ -1,0 +1,3 @@
+method,components,dimensionality_reduction_percent,test_mse,training_explained_variance_percent
+PCA-EVD,100,95.74829931972789,0.002024883101582996,90.48813903966122
+PCA-EVD,500,78.74149659863946,0.00012194153451483092,99.50209092175572
